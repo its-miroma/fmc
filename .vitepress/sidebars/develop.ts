@@ -233,7 +233,7 @@ export default {
           items: [
             //
             {
-              base: "/26.1/develop/porting",
+              base: "/26.1.2/develop/porting",
               link: "/fabric-api",
             },
           ],
