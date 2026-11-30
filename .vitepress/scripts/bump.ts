@@ -118,9 +118,10 @@ console.log(`Migrating content to 'versions/${oldVersion}/'...`);
 for (const file of tinyglobby.globSync("**/*.md", {
   ignore: [
     "README.md",
-    "contributing.md",
-    "versions/**/*.md",
-    "+([0-9.])/**/*.md",
+    "unused.md",
+    "**/contributing.md",
+    "versions/**/*",
+    "+([0-9.])/**/*",
     "node_modules/**/*",
   ],
   onlyFiles: true,
